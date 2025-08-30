@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #3A2D7A, #8B2357);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.container{
+    background: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 5px;
+}
+h1{
+    color: rgb(87, 86, 86);
+    margin-bottom: 10px;
+}
+button{
+    background: #3A2D7A;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+button:hover{
+    background: #8B2357;
+}
+img{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    display: none;
+}
+.anime-name{
+    margin: 20px;
+    background: green;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: 600;
+}
+.anime-container{
+    display: none;
+}
